@@ -1,0 +1,88 @@
+{
+  "serverName": "OpenMeet",
+  "publicUrl": "https://meet.example.local",
+  "timezone": "Asia/Damascus",
+  "defaultLanguage": "ar",
+  "http": {
+    "port": 80,
+    "redirectToHttps": true
+  },
+  "https": {
+    "enabled": true,
+    "port": 443,
+    "pfxPath": "C:/OpenMeet/certs/server.pfx",
+    "pfxPassphrase": "CHANGE_ME",
+    "certPath": "",
+    "keyPath": ""
+  },
+  "jwtSecret": "GENERATED_AT_INSTALL",
+  "sessionHours": 12,
+  "livekit": {
+    "internalUrl": "http://127.0.0.1:7880",
+    "apiKey": "GENERATED_AT_INSTALL",
+    "apiSecret": "GENERATED_AT_INSTALL"
+  },
+  "auth": {
+    "allowLocalAccounts": true,
+    "ldap": {
+      "enabled": false,
+      "url": "ldaps://dc01.example.local:636",
+      "tlsRejectUnauthorized": false,
+      "domain": "EXAMPLE",
+      "upnSuffix": "example.local",
+      "baseDN": "DC=example,DC=local",
+      "bindDN": "CN=svc-openmeet,OU=Service Accounts,DC=example,DC=local",
+      "bindPassword": "CHANGE_ME",
+      "userFilter": "(&(objectCategory=person)(objectClass=user)(sAMAccountName={{username}}))",
+      "allowedGroupDN": "",
+      "adminGroupDN": "CN=OpenMeet-Admins,OU=Groups,DC=example,DC=local",
+      "syncIntervalHours": 6
+    }
+  },
+  "smtp": {
+    "enabled": false,
+    "host": "mail.example.local",
+    "port": 587,
+    "secure": false,
+    "requireTLS": true,
+    "user": "openmeet@example.local",
+    "password": "CHANGE_ME",
+    "from": "OpenMeet <openmeet@example.local>",
+    "tlsRejectUnauthorized": false
+  },
+  "meetings": {
+    "reminderMinutes": 15,
+    "allowGuestsByDefault": false,
+    "maxParticipantsPerRoom": 200,
+    "defaultDurationMinutes": 60,
+    "recordingRetentionDays": 0
+  },
+  "uploads": {
+    "maxFileMB": 50
+  },
+  "branding": {
+    "orgNameAr": "مؤسستي",
+    "orgNameEn": "My Organization",
+    "productName": "OpenMeet",
+    "primary": "#4F46E5",
+    "accent": "#06B6D4",
+    "loginHeadlineAr": "منصة الاجتماعات والاتصالات المؤسسية",
+    "loginHeadlineEn": "Enterprise meetings & communications",
+    "footerNote": "CONFIDENTIAL – For internal use only"
+  },
+  "security": {
+    "minPasswordLength": 8,
+    "lockoutAttempts": 5,
+    "lockoutMinutes": 5,
+    "blockedExtensions": "exe,bat,cmd,com,scr,ps1,vbs,js,msi,jar,hta,lnk"
+  },
+  "features": {
+    "chat": true,
+    "fileSharing": true,
+    "guests": true,
+    "screenShare": true,
+    "directCalls": true,
+    "recording": true,
+    "noiseSuppression": true
+  }
+}

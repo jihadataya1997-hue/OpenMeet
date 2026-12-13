@@ -1,0 +1,28 @@
+{
+  "name": "openmeet-server",
+  "version": "1.3.0",
+  "description": "OpenMeet video conferencing, chat and meeting scheduling server",
+  "main": "src/index.js",
+  "private": true,
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=22.5"
+  },
+  "scripts": {
+    "start": "node --no-warnings src/index.js",
+    "create-admin": "node --no-warnings src/cli.js create-admin"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cookie": "^2.0.2",
+    "express": "^4.22.3",
+    "http-proxy": "^1.18.1",
+    "jsonwebtoken": "^9.0.3",
+    "ldapts": "^9.3.6",
+    "livekit-client": "^2.26.3",
+    "livekit-server-sdk": "^2.20.2",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.6",
+    "socket.io": "^4.8.4"
+  }
+}

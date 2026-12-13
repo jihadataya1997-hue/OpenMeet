@@ -1,0 +1,11 @@
+node_modules/
+release/
+dist/
+data/
+config.json
+!server/config.example.json
+*.pfx
+*.pem
+*.key
+desktop-win/build/
+*.exe
